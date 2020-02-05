@@ -9,3 +9,9 @@
 15 minutes - meet with Dr. Weese about initial feature list and database design
 ## Total
 70 minutes in week 1
+
+# Week 2
+## Design
+75 minutes - create 1st presentation and mock-up screens
+## Total
+75 minutes in week 2
