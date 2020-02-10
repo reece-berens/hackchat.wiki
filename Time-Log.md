@@ -15,3 +15,9 @@
 75 minutes - create 1st presentation and mock-up screens
 ## Total
 75 minutes in week 2
+
+# Week 3
+## Coding
+70 minutes - follow Vue tutorials and become familiar with the framework
+## Total
+70 minutes total in week 3
