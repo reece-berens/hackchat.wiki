@@ -21,3 +21,10 @@
 70 minutes - follow Vue tutorials and become familiar with the framework
 ## Total
 70 minutes total in week 3
+
+# Week 4
+## Coding
+25 minutes - work with Vue framework
+45 minutes - follow Channels tutorial to set up basic multi-user chat server
+## Total
+70 minutes total in week 4
