@@ -28,3 +28,10 @@
 45 minutes - follow Channels tutorial to set up basic multi-user chat server
 ## Total
 70 minutes total in week 4
+
+# Week 5
+## Coding
+105 minutes - connect Channels test environment to a database to store messages sent by a user
+15 minutes - research MLH login and authentication
+## Total
+120 minutes total in week 5
