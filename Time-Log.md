@@ -35,3 +35,9 @@
 15 minutes - research MLH login and authentication
 ## Total
 120 minutes total in week 5
+
+# Week 6
+## Coding
+75 minutes - work on MLH login
+## Total
+75 minutes total in week 6
