@@ -41,3 +41,13 @@
 75 minutes - work on MLH login
 ## Total
 75 minutes total in week 6
+
+# Week 7
+## Coding
+45 minutes - work on MLH login
+## Design
+15 minutes - revisit database design
+## Meetings
+90 minutes - work with Dr. Weese on MLH login
+## Total
+150 minutes total for week 7
