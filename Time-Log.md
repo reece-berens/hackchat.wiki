@@ -51,3 +51,12 @@
 90 minutes - work with Dr. Weese on MLH login
 ## Total
 150 minutes total for week 7
+
+# Week 8
+## Coding
+70 minutes - set up core application environment
+90 minutes - work on landing page and css
+50 minutes - work on login page
+30 minutes - begin integrating chat functionality into core app
+## Total
+240 minutes total for week 8
