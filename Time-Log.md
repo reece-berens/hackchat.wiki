@@ -60,3 +60,13 @@
 30 minutes - begin integrating chat functionality into core app
 ## Total
 240 minutes total for week 8
+
+# Week 9
+## Coding
+50 minutes - implement chat functionality on server
+35 minutes - add ChannelPermissions for each user on login
+90 minutes - implement chat window on webpage
+65 minutes - add WebSocket connection to webpage
+40 minutes - add WebSocket connection to server
+## Total
+280 minutes total for week 9
