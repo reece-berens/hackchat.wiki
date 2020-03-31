@@ -70,3 +70,11 @@
 40 minutes - add WebSocket connection to server
 ## Total
 280 minutes total for week 9
+
+# Week 10
+## Coding
+10 minutes - make scrollable chat box
+75 minutes - give Vue properties to channel and participant windows
+55 minutes - work on organizer's mute functionality
+## Total
+140 minutes total for week 10
