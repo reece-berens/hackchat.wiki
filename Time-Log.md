@@ -78,3 +78,12 @@
 55 minutes - work on organizer's mute functionality
 ## Total
 140 minutes total for week 10
+
+# Week 11
+## Coding
+155 minutes - add ability for organizers to mute participants
+35 minutes - work on message text box UI
+20 minutes - add user mentions within message
+30 minutes - add navbar to top of webpages
+## Total
+240 minutes total for week 11
