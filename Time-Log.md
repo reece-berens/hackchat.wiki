@@ -87,3 +87,13 @@
 30 minutes - add navbar to top of webpages
 ## Total
 240 minutes total for week 11
+
+# Week 12
+## Coding
+20 minutes - add channels list to chat landing page
+10 minutes - refactor channels Vue object
+20 minutes - add participant token for chat page
+## Meeting
+30 minutes - status update meeting with Dr. Weese
+## Total
+80 minutes total in week 12
