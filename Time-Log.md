@@ -97,3 +97,10 @@
 30 minutes - status update meeting with Dr. Weese
 ## Total
 80 minutes total in week 12
+
+# Week 13
+## Coding
+30 minutes - add mention notifications to channels tab for channels other than the one a user is currently in
+40 minutes - user sees all unread messages when loading the chat page, or previous few messages if all are read
+## Total
+70 minutes total in week 13
