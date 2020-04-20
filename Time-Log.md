@@ -24,14 +24,14 @@
 
 # Week 4
 ## Coding
-25 minutes - work with Vue framework
+25 minutes - work with Vue framework\
 45 minutes - follow Channels tutorial to set up basic multi-user chat server
 ## Total
 70 minutes total in week 4
 
 # Week 5
 ## Coding
-105 minutes - connect Channels test environment to a database to store messages sent by a user
+105 minutes - connect Channels test environment to a database to store messages sent by a user\
 15 minutes - research MLH login and authentication
 ## Total
 120 minutes total in week 5
@@ -54,44 +54,44 @@
 
 # Week 8
 ## Coding
-70 minutes - set up core application environment
-90 minutes - work on landing page and css
-50 minutes - work on login page
+70 minutes - set up core application environment\
+90 minutes - work on landing page and css\
+50 minutes - work on login page\
 30 minutes - begin integrating chat functionality into core app
 ## Total
 240 minutes total for week 8
 
 # Week 9
 ## Coding
-50 minutes - implement chat functionality on server
-35 minutes - add ChannelPermissions for each user on login
-90 minutes - implement chat window on webpage
-65 minutes - add WebSocket connection to webpage
+50 minutes - implement chat functionality on server\
+35 minutes - add ChannelPermissions for each user on login\
+90 minutes - implement chat window on webpage\
+65 minutes - add WebSocket connection to webpage\
 40 minutes - add WebSocket connection to server
 ## Total
 280 minutes total for week 9
 
 # Week 10
 ## Coding
-10 minutes - make scrollable chat box
-75 minutes - give Vue properties to channel and participant windows
+10 minutes - make scrollable chat box\
+75 minutes - give Vue properties to channel and participant windows\
 55 minutes - work on organizer's mute functionality
 ## Total
 140 minutes total for week 10
 
 # Week 11
 ## Coding
-155 minutes - add ability for organizers to mute participants
-35 minutes - work on message text box UI
-20 minutes - add user mentions within message
+155 minutes - add ability for organizers to mute participants\
+35 minutes - work on message text box UI\
+20 minutes - add user mentions within message\
 30 minutes - add navbar to top of webpages
 ## Total
 240 minutes total for week 11
 
 # Week 12
 ## Coding
-20 minutes - add channels list to chat landing page
-10 minutes - refactor channels Vue object
+20 minutes - add channels list to chat landing page\
+10 minutes - refactor channels Vue object\
 20 minutes - add participant token for chat page
 ## Meeting
 30 minutes - status update meeting with Dr. Weese
@@ -100,7 +100,7 @@
 
 # Week 13
 ## Coding
-30 minutes - add mention notifications to channels tab for channels other than the one a user is currently in
+30 minutes - add mention notifications to channels tab for channels other than the one a user is currently in\
 40 minutes - user sees all unread messages when loading the chat page, or previous few messages if all are read
 ## Total
 70 minutes total in week 13
