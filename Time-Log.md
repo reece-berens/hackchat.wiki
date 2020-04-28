@@ -104,3 +104,14 @@
 40 minutes - user sees all unread messages when loading the chat page, or previous few messages if all are read
 ## Total
 70 minutes total in week 13
+
+# Week 14
+## Coding
+50 minutes - add Load Previous Messages functionality to chat page\
+30 minutes - implement banned word/phrase functionality and mute users for sending a banned word/phrase\
+25 minutes - put users in their own groups to reduce network traffic to all users\
+30 minutes - make website forward-facing to the Internet when the server is running on my desktop
+## Meetings
+20 minutes - show project to other student and get feedback
+## Total
+155 minutes total in week 14
