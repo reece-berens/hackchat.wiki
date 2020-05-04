@@ -78,7 +78,7 @@ Save the channel.
 
 ## Add ChannelPermissions for Superusers
 Since the superuser does not log in to the chat page through MLH, **you will need to create its ChannelPermission objects manually**. Do this in the Channel Permissions model.\
-Choose the channel to create an object for, then select the email address associated with the superuser. Set the PermissionStatus to 3 (all permissions) and leave LastReadMessage as 1.\
+Choose the channel to create an object for, then select the email address associated with the superuser. Set the PermissionStatus to 3 (all permissions) and leave LastReadMessage as 1.
 
 # Set up Redis Server
 A Redis server is needed to assist with chat functionality. This project has been tested with Docker holding a Redis server, but other options may be available.\
