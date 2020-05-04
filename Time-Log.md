@@ -115,3 +115,11 @@
 20 minutes - show project to other student and get feedback
 ## Total
 155 minutes total in week 14
+
+# Week 15
+## Coding
+20 minutes - bug fixes and changes after using the system from a user's perspective
+## Features
+60 minutes - create installation and set-up guide for the project
+## Total
+80 minutes total in week 15
