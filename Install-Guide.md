@@ -46,7 +46,7 @@ Have the Application ID and Secret Key available for the following steps.
 
 # Administrator Page Setup
 Start the server by running `python manage.py runserver` while in the server's root folder.\
-Navigate to `127.0.0.1:8000/admin` in a web browser and log in with the superuser credentials from above.\
+Navigate to `127.0.0.1:8000/admin` in a web browser and log in with the superuser credentials from above.
 
 ## Set up MLH Login
 Create a new Site by clicking on the Sites model and clicking the Add Site button in the top right corner of the page.\
