@@ -82,7 +82,7 @@ Choose the channel to create an object for, then select the email address associ
 
 # Set up Redis Server
 A Redis server is needed to assist with chat functionality. This project has been tested with Docker holding a Redis server, but other options may be available.\
-Download Docker for the platform you are running the web server on.\
+[Download Docker](https://www.docker.com/) for the platform you are running the web server on.\
 In a command line window, run `docker run -p 6379:6379 -d redis:5` to start the Redis server. If you need to change the port number, ensure it is changed in `hackchat/settings.py` on line 153.
 
 # Final Setup
