@@ -1,4 +1,3 @@
-NOTE: This is still a work in progress
 # Get the Source Code
 Get the code for this project by running `git clone https://github.com/reece-berens/hackchat` in the folder you want the project to be saved in
 
