@@ -123,3 +123,7 @@
 60 minutes - create installation and set-up guide for the project
 ## Total
 80 minutes total in week 15
+
+# Total Project Time
+1,865 minutes total
+31.08 hours total
