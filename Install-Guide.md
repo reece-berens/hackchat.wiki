@@ -42,6 +42,8 @@ Enter a username for the superuser, an e-mail address (preferably one that isn't
 
 # Create MLH Application
 An MLH application will be needed for user log-in. Go to [the MLH website](https://my.mlh.io/docs#started) for information on creating an application.\
+You will need to include the correct callback URLs in the application. They will be in the form of\
+`http://<IP to access website>/accounts/MLH/login/callback/`.\
 Have the Application ID and Secret Key available for the following steps.
 
 # Administrator Page Setup
